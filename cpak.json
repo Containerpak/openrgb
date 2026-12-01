@@ -4,7 +4,7 @@
   "name": "OpenRGB",
   "description": "Control RGB lighting without manufacturer software.",
   "version": "1.0rc3",
-  "image": "ghcr.io/containerpak/openrgb@sha256:8f53b8d1c07f449af621b70f634ca29d13cf4b1d3de9d60266061316f9ec172e",
+  "image": "ghcr.io/containerpak/openrgb@sha256:ec256000cbab94f8351cfd71dacf3623bd34d9628d3dbaad3ee104ce0c7f5000",
   "binaries": [
     "/usr/bin/openrgb"
   ],
